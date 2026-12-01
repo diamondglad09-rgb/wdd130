@@ -52,6 +52,80 @@ header nav a {
     text-decoration: none;
 }
 
+.newsletter {
+    background-color: #e5f2f2;
+    pad: 40px 25px;
+    margin: 30px auto;
+    text-align: center;
+}
+
+.newsletter h2 {
+    color: #164e63;
+    margin-bottom: 15px;
+}
+
+.newsletter form {
+    max-width: 450px;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    text-align: left;
+}
+
+.newsletter input[type="text"],
+.newsletter input[type="email"] {
+    padding: 12px;
+    border: 1px solid #999;
+    border-radius: 5px;
+}
+
+.newsletter button {
+    padding: 12px;
+    background-color: #164e63;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.home-cta {
+    text-align: center;
+    background-color: #164e63;
+    color: white;
+    padding: 45px 20px;
+    margin: 30px 0;
+}
+
+.home-cta h2 {
+    margin-bottom: 15px;
+}
+
+.home-cta p {
+    max-width: 700px;
+    margin: auto;
+}
+
+.grid-container figure {
+    text-align: center;
+}
+
+.grid-container figure p {
+    padding: 10px;
+    line-height: 1.6;
+}
+
+.hero-container {
+    position: relative;
+    width: 200px;
+}
+
 .hero {
     position: relative;
 }
@@ -181,6 +255,127 @@ section {
     margin-bottom: 0;
 }
 
+.trips-hero {
+    background-color: #164e63;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.trips-hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.trips-hero p {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+}
+
+.trips-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25;
+    padding: 40px 20px;
+}
+
+.trip-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.trip-card h2 {
+    color: #164e63;
+    margin: 15px 0;
+}
+
+.trip-card h3 {
+    margin-top: 15px;
+    color: #287271;
+}
+
+.trip-card p {
+    margin: 8px 0;
+    line-height: 1.6;
+}
+
+.schedule-section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.schedule-section h2 {
+    color: #164e63;
+    margin-bottom: 15px;
+}
+
+.schedule-section table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+    background-color: white;
+}
+
+.schedule-section th,
+.schedule-section td {
+    border: 1px solid #ccc;
+    padding: 15px;
+}
+
+.schedule-table th {
+    background-color: #164e63;
+    color: white;
+}
+
+.schedule-table tr:nth-child(even) {
+    background-color: #e6f2f2;
+}
+
+.contact-cta {
+    background-color: #d8eeee;
+    text-align: center;
+    padding: 50px 20px;
+    margin: 30px 0;
+}
+
+.contact-cta h2 {
+    color: #164e63;
+    margin-bottom: 15px;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: #e9a23b;
+    color: #17252a;
+    padding: 12px 5px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: bold;
+    margin-top: 15px;
+}
+
+.cta-button:hover {
+    background-color: #f5bd60;
+}
+
+.trips-grid {
+    grid-template-columns: 1fr;
+}
+
+.trips-hero h1 {
+    font-size: 1.8rem;
+}
+
+.schedule-section {
+    overflow-x: auto;
+}
+
+.schedule-table {
+    min-width: 550px;
+}
+
 .employees {
     padding: 30px 20px;
     background-color: #f4f4f4;
@@ -268,14 +463,10 @@ form {
 
 footer {
     display: flex;
-    flex-direction: column;
+    justify-content: space-between;
     align-items: center;
-    justify-content: center;
-    text-align: center;
-    padding: 30px 20px;
-    margin-top: 40px;
+    padding: 1.5rem 2rem;
     background-color: var(--primary-color);
-    color: white;
 }
 
 footer p {
@@ -289,7 +480,12 @@ footer p {
 }
 
 .socialmedia a {
-    text-decoration: none;
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    border: 1px solid #333;
+    text-align: center;
+    line-height: 30px;
 }
 
 .socialmedia img {
