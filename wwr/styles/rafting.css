@@ -60,7 +60,7 @@ header nav a {
 }
 
 .newsletter h2 {
-    color: #164e63;
+    color: var(--primary-color);
     margin-bottom: 15px;
 }
 
@@ -82,7 +82,7 @@ header nav a {
 
 .newsletter button {
     padding: 12px;
-    background-color: #164e63;
+    background-color: #f4f4f4;
     color: white;
     border: none;
     cursor: pointer;
@@ -93,6 +93,12 @@ header nav a {
     display: flex;
     align-items: center;
     gap: 10px;
+}
+
+.checkbox-group input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
 }
 
 .home-cta {
@@ -123,7 +129,16 @@ header nav a {
 
 .hero-container {
     position: relative;
-    width: 200px;
+    width: 100%;
+    height: 500px;
+    overflow: hidden;
+}
+
+.hero-container img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
 
 .hero {
@@ -358,10 +373,6 @@ section {
 
 .cta-button:hover {
     background-color: #f5bd60;
-}
-
-.trips-grid {
-    grid-template-columns: 1fr;
 }
 
 .trips-hero h1 {
