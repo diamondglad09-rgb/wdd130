@@ -21,7 +21,8 @@ body {
 header,
 main,
 footer {
-    width: 840px;
+    width: 100%;
+    max-width: 840px;
     margin: 0 auto;
 }
 
@@ -82,7 +83,7 @@ header nav a {
 
 .newsletter button {
     padding: 12px;
-    background-color: #f4f4f4;
+    background-color: var(--primary-color);
     color: white;
     border: none;
     cursor: pointer;
@@ -103,13 +104,14 @@ header nav a {
 
 .home-cta {
     text-align: center;
-    background-color: #164e63;
+    background-color: var(--primary-color);
     color: white;
     padding: 45px 20px;
     margin: 30px 0;
 }
 
 .home-cta h2 {
+    color: white;
     margin-bottom: 15px;
 }
 
@@ -118,8 +120,31 @@ header nav a {
     margin: auto;
 }
 
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
 .grid-container figure {
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
     text-align: center;
+    overflow: hidden;
+}
+
+.grid-container figure img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    display: block;
+}
+
+.grid-container figure figcaption {
+    font-weight: bold;
+    padding: 10px;
+    color: var(--primary-color);
 }
 
 .grid-container figure p {
@@ -151,6 +176,18 @@ header nav a {
     height: auto;
 }
 
+.hero-container h1 {
+    position: absolute;
+    top: 20px;
+    width: 100%;
+    padding: 12px;
+    text-align: center;
+    background-color: rgba(38, 70, 83, 0.85);
+    color: white;
+    font-family: var(--heading-font);
+    font-size: 1.5rem;
+}
+
 .hero h1 {
     position: absolute;
     top: 20px;
@@ -161,6 +198,27 @@ header nav a {
     color: white;
     font-family: var(--heading-font);
     font-size: 1.5rem;
+}
+
+.hero-container h4 {
+    position: absolute;
+    top: 120px;
+    width: 100%;
+    text-align: center;
+    color: white;
+}
+
+.hero-container a {
+    position: absolute;
+    top: 190px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: var(--accent1-color);
+    color: var(--primary-color);
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
 }
 
 .hero article {
@@ -217,9 +275,9 @@ section {
 
 .history-content img {
     width: 250px;
-    height: auto;
+    height: 180px;
     object-fit: cover;
-    border-radius: 4px;
+    border-radius: 6px;
 }
 
 .adventure {
@@ -271,15 +329,17 @@ section {
 }
 
 .trips-hero {
-    background-color: #164e63;
+    background-color: var(--primary-color);
     color: white;
     text-align: center;
     padding: 60px 20px;
 }
 
 .trips-hero h1 {
-    font-size: 2.5rem;
+    font-family: var(--heading-font);
+    font-size: 2rem;
     margin-bottom: 15px;
+    color: white;
 }
 
 .trips-hero p {
@@ -287,10 +347,10 @@ section {
     margin-bottom: 20px;
 }
 
-.trips-grid {
+.trip-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 25;
+    gap: 25px;
     padding: 40px 20px;
 }
 
@@ -301,14 +361,22 @@ section {
     border-radius: 8px;
 }
 
+.trip-card {
+    background-color: #f4f4f4;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
 .trip-card h2 {
-    color: #164e63;
+    color: var(--primary-color);
     margin: 15px 0;
 }
 
 .trip-card h3 {
     margin-top: 15px;
-    color: #287271;
+    margin-bottom: 10px;
+    color: var(--primary-color);
 }
 
 .trip-card p {
@@ -322,7 +390,7 @@ section {
 }
 
 .schedule-section h2 {
-    color: #164e63;
+    color: var(--primary-color);
     margin-bottom: 15px;
 }
 
@@ -337,38 +405,51 @@ section {
 .schedule-section td {
     border: 1px solid #ccc;
     padding: 15px;
+    text-align: center;
 }
 
 .schedule-table th {
-    background-color: #164e63;
+    background-color: var(--primary-color);
     color: white;
 }
 
 .schedule-table tr:nth-child(even) {
-    background-color: #e6f2f2;
+    background-color: #e5f2f2;
+}
+
+.schedule-section tr:nth-child(odd) {
+    background-color: #ffffff;
 }
 
 .contact-cta {
-    background-color: #d8eeee;
+    background-color: #e5f2f2;
     text-align: center;
     padding: 50px 20px;
     margin: 30px 0;
+    border-radius: 6px;
 }
 
 .contact-cta h2 {
-    color: #164e63;
+    color: var(--primary-color);
     margin-bottom: 15px;
+}
+
+.contact-cta p {
+    max-width: 650px;
+    margin: 0 auto;
+    line-height: 1.6;
 }
 
 .cta-button {
     display: inline-block;
-    background-color: #e9a23b;
-    color: #17252a;
+    background-color: var(--accent1-color);
+    color: var(--primary-color);
     padding: 12px 5px;
     text-decoration: none;
     font-weight: bold;
-    border-radius: bold;
+    border-radius: 5px;
     margin-top: 15px;
+    transition: background-color 0.3s ease;
 }
 
 .cta-button:hover {
