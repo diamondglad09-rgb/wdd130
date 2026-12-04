@@ -55,7 +55,7 @@ header nav a {
 
 .newsletter {
     background-color: #e5f2f2;
-    pad: 40px 25px;
+    padding: 40px 25px;
     margin: 30px auto;
     text-align: center;
 }
@@ -124,6 +124,7 @@ header nav a {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 20px;
+    align-items: start;
 }
 
 .grid-container figure {
@@ -444,7 +445,7 @@ section {
     display: inline-block;
     background-color: var(--accent1-color);
     color: var(--primary-color);
-    padding: 12px 5px;
+    padding: 12px 24px;
     text-decoration: none;
     font-weight: bold;
     border-radius: 5px;
@@ -584,4 +585,47 @@ footer p {
     width: 30px;
     height: 30px;
     display: block;
+}
+
+@media screen and (max-width: 600px) {
+    header {
+        grid-template-columns: 1fr;
+        justify-items: center;
+        gap: 15px;
+    }
+
+    header nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero-container {
+        height: 350px;
+    }
+
+    .trip-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .adventure-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .employee-profiles {
+        grid-template-columns: 1fr;
+    }
+
+    .map-form-container {
+        grid-template-columns: 1fr;
+    }
+
+    .trips-hero h1 {
+        font-size: 1.6rem;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
 }
