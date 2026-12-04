@@ -38,7 +38,6 @@ h2 {
     margin-top: 20px;
 }
 
-/* Header & Navigation */
 header {
     background-color: var(--primary-color);
     display: grid;
@@ -64,7 +63,6 @@ header nav a {
     text-decoration: none;
 }
 
-/* Buttons */
 .cta-button {
     display: inline-block;
     background-color: var(--accent1-color);
@@ -81,7 +79,6 @@ header nav a {
     background-color: #f5bd60;
 }
 
-/* Home Hero & Grids */
 .hero-container {
     position: relative;
     width: 100%;
@@ -164,7 +161,6 @@ header nav a {
     line-height: 1.6;
 }
 
-/* Newsletter & Home CTA */
 .newsletter {
     background-color: var(--surface-tint);
     padding: 40px 25px;
@@ -232,7 +228,6 @@ header nav a {
     margin: auto;
 }
 
-/* About Page */
 .hero {
     position: relative;
 }
@@ -344,7 +339,6 @@ header nav a {
     color: var(--accent2-color);
 }
 
-/* Trips Page */
 .trips-hero {
     background-color: var(--primary-color);
     color: #ffffff;
@@ -450,7 +444,6 @@ header nav a {
     line-height: 1.6;
 }
 
-/* Contact Page */
 .contact-info {
     text-align: center;
     margin-bottom: 0;
@@ -504,7 +497,6 @@ fieldset label {
     border-radius: 4px;
 }
 
-/* Footer */
 footer {
     display: flex;
     justify-content: space-between;
@@ -538,7 +530,6 @@ footer p {
     display: block;
 }
 
-/* Mobile Styles */
 @media screen and (max-width: 600px) {
     header {
         grid-template-columns: 1fr;
